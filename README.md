@@ -1,49 +1,36 @@
-# 🍛 Mess Management Bangladesh — Easy CV BD | মেস ম্যানেজমেন্ট সিস্টেম বাংলাদেশ
+# মেস ম্যানেজমেন্ট সিস্টেম বাংলাদেশ — Mess Management Bangladesh
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-Bangladesh-0a7d42) ![Bangla + English](https://img.shields.io/badge/Bangla%20%2B%20English-Guide-blue) ![README Only](https://img.shields.io/badge/README-Only%20Demo-orange) ![No Source Code](https://img.shields.io/badge/No-Source%20Code-red)
+খাতা-কলমে মেসের হিসাব রাখতে গিয়ে মাস শেষে মিল রেট আর ব্যালেন্স মেলাতে ঝামেলা হয় সব মেসেই। **Easy Mess**-এ বাজারের খরচ, মিল সংখ্যা ও সদস্যদের জমা ডিজিটালভাবে রাখা যায় — মিল রেট নিজে থেকেই হিসাব হয়, আর প্রতিটি সদস্য নিজের ব্যালেন্স নিজেই দেখতে পারে।
 
-**Manage mess meal, bazar and member accounts online** with Easy CV BD — for students, bachelors and job holders in Bangladesh hostels and shared flats.
+👉 **[মেসের হিসাব শুরু করুন](https://easycvbd.com/mess/index.php)**
 
-**Easy CV BD দিয়ে অনলাইনে মেসের মিল, বাজার ও সদস্যদের হিসাব রাখুন** — বাংলাদেশের ছাত্র, ব্যাচেলর ও চাকরিজীবীদের হোস্টেল ও শেয়ার্ড ফ্ল্যাটের জন্য।
+## সিস্টেমে যা আছে
 
-> ✅ Public demo/SEO guide only — README only, no source code. / শুধু পাবলিক ডেমো/SEO গাইড — শুধু README, সোর্স কোড নেই।
+- **Auto meal rate calculation** — মোট বাজার খরচকে মোট মিল দিয়ে ভাগ করে রিয়েল-টাইমে মিল রেট আপডেট হয়
+- **Multi-member log** — প্রতিটি সদস্য নিজের অ্যাকাউন্ট থেকে মিল এন্ট্রি করে নিজের জমা ও ব্যালেন্স দেখতে পারে
+- **বাজার খরচের হিসাব** — প্রতিদিনের বাজার ও খরচের বিবরণ সবার সামনে স্বচ্ছভাবে থাকে
+- **Monthly history** — পুরোনো মাসের মিল ও বাজারের বিস্তারিত সামারি এক ক্লিকে download করা যায়
+- **Invite code সিস্টেম** — মেসের সদস্যরাই শুধু গ্রুপে যোগ দিতে পারে
+- **Mobile responsive** — ফোন থেকেই পুরো মেস পরিচালনা করা যায়
 
-## 🔗 Links / লিংক
+## কেন ব্যবহার করবেন
 
-| Item | Link |
-|---|---|
-| 👉 Live mess system / লাইভ মেস সিস্টেম | https://easycvbd.com/mess/index.php |
-| 🛠️ All tools / সব টুল | https://easycvbd.com/tools.php |
-| 🏠 Main site / মূল সাইট | https://easycvbd.com/ |
+হিসাব স্বচ্ছ থাকলে ম্যানেজার নিয়ে সন্দেহ থাকে না, মাস শেষে ঘণ্টার পর ঘণ্টা হিসাব মেলানোর ঝামেলা থাকে না, আর সবাই নিজের অবস্থা যেকোনো সময় দেখতে পারে। ছাত্র, ব্যাচেলর ও চাকরিজীবীদের হোস্টেল ও শেয়ার্ড ফ্ল্যাটের জন্য উপযোগী।
 
-## ✨ Features / 🇧🇩 ফিচারসমূহ
+## কীভাবে শুরু করবেন
 
-| English | বাংলা |
-|---|---|
-| Meal count & meal rate | মিল সংখ্যা ও মিল রেট |
-| Bazar expense tracking | বাজার খরচের হিসাব |
-| Member deposit & balance | সদস্যের জমা ও ব্যালেন্স |
-| Monthly mess report | মাসিক মেস রিপোর্ট |
-| Mobile & computer friendly | মোবাইল ও কম্পিউটারে চলে |
+1. ফ্রি অ্যাকাউন্ট খুলে মেসের গ্রুপ তৈরি করুন।
+2. সদস্যদের invite করে মিল ও বাজার খরচ এন্ট্রি করুন।
+3. মাস শেষে meal rate ও প্রত্যেকের ব্যালেন্স দেখে হিসাব মিলিয়ে নিন।
 
-## 📝 How to use / কীভাবে ব্যবহার করবেন
+## সাধারণ প্রশ্ন
 
-1. 👉 Open the live mess system. / লাইভ মেস সিস্টেম খুলুন।
-2. 👥 Add members, meals and bazar costs. / সদস্য, মিল ও বাজার খরচ যোগ করুন।
-3. ✅ Check meal rate and balances. / মিল রেট ও ব্যালেন্স দেখুন।
+**সব সদস্যকে কি অ্যাকাউন্ট খুলতে হবে?**
+প্রতিটি সদস্য নিজের অ্যাকাউন্ট থেকে মিল এন্ট্রি ও ব্যালেন্স দেখতে পারে; invite code দিয়ে গ্রুপে যোগ দেওয়া যায়।
 
-## 🖼️ Screenshot / স্ক্রিনশট
+**পুরোনো মাসের হিসাব পাওয়া যাবে?**
+হ্যাঁ, monthly history থেকে আগের মাসের সামারি download করা যায়।
 
-Screenshot placeholder: live page above; no screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ পেজ উপরে; এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
+---
 
-## 🔑 Keywords / কিওয়ার্ড
-
-`mess management bangladesh` · `mess meal hisab` · `মেস ম্যানেজমেন্ট` · `মিল রেট হিসাব` · `easycvbd`
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | প্রশ্ন | Answer / উত্তর |
-|---|---|---|
-| Who is it for? | কাদের জন্য? | ✅ Students, bachelors, job holders. / ছাত্র, ব্যাচেলর, চাকরিজীবী। |
-| Mobile use? | মোবাইলে চলবে কি? | ✅ Yes. / হ্যাঁ। |
-| Source code? | সোর্স কোড আছে কি? | ❌ No, README-only demo. / না, শুধু README ডেমো। |
+*Easy CV BD — মেস ম্যানেজমেন্ট, CV ও career tools: [easycvbd.com](https://easycvbd.com/)*
